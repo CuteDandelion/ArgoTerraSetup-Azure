@@ -1,0 +1,4 @@
+# This is a example
+
+client_id     = "<azure-service-principal-client-id>"
+client_secret = "<azure-service-principal-client-secret>"
